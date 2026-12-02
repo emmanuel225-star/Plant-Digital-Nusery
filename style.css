@@ -1,3 +1,4 @@
+/* Base */
 * {
   box-sizing: border-box;
 }
@@ -6,9 +7,12 @@ html {
 }
 body {
   margin: 0;
-  color: #4a1c40;
+  color: #173c2c;
   background: #fff;
-  font: size 15px;
+  font:
+    15px/1.55 "DM Sans",
+    Arial,
+    sans-serif;
 }
 a {
   color: inherit;
@@ -19,4 +23,16 @@ h3,
 p,
 figure {
   margin-top: 0;
+}
+h1,
+h2,
+.carte-geste h3,
+.liste-connectee h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 400;
+}
+h2 {
+  margin-bottom: 5px;
+  font-size: clamp(27px, 3vw, 38px);
+  line-height: 1.22;
 }

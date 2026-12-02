@@ -17,56 +17,56 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="Site-header">
-      <a href="brand" href="#Acceuil" aria-label="plant.  — accueil">
-        <span class="De marque">Plant.</span>
-        <span class="Slogan de marque">Digital Nursery</span>
+    <header class="en-tete-site">
+      <a class="marque" href="#accueil" aria-label="plant. — accueil">
+        <span class="nom-marque">Plant.</span>
+        <span class="slogan-marque">Digital Nursery</span>
       </a>
-      <nav class="Barre de navigation principale" aria-label="Navigation Principale">
-        <a href="#acceuil">Acceuil</a>
+      <nav class="navigation-principale" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
         <a href="#parcours">Les étapes</a>
-        <a href="#pepiniere">Notre pépiniere</a>
+        <a href="#pepiniere">Notre pépinière</a>
       </nav>
-      <a class="Bouton" href="Parcours">Explorer le Parcours</a>
+      <a class="bouton bouton-petit" href="#parcours">Explorer le parcours</a>
     </header>
     <main>
       <section
-        class="bloc de présentation principal"
-        id="acceuil"
-        aria-labelledby="titre principal"
+        class="presentation-principale conteneur-section"
+        id="accueil"
+        aria-labelledby="titre-principal"
       >
-        <div class="Copie">
-          <p class="Sous-titre">Cultiver Aujourd'hui, comprendre Demain</p>
-          <h1 class="texte-intro">Tout commence <br />Par une graine</h1>
-          <p class="paragraphe d'intro">
+        <div class="copie-principale">
+          <p class="surtitre">Cultiver aujourd'hui, comprendre demain</p>
+          <h1 id="titre-principal">Tout commence <br />par une graine</h1>
+          <p class="intro-principale">
             De la premiere semence au repiquage, découvrez les gestes qui font grandir une
             pépinière. Un parcours visuel , au plus près du vivant
           </p>
-          <a class="Bouton" href="Gestes"
+          <a class="bouton" href="#gestes"
             >Découvrir les Bons Gestes <span aria-hidden="true">↗</span></a
           >
-          <p class="phrase">Apprendre par l'image , un geste a la fois</p>
+          <p class="note-apprentissage">Apprendre par l'image, un geste à la fois</p>
         </div>
-        <figure class="fig">
-          <div class="legendefig">
+        <figure class="visuel-principal">
+          <div class="legende-visuel">
             <span>Du semis a la vie </span>
             <strong> Jeunes Plants en pépinière </strong>
           </div>
         </figure>
       </section>
-      <aside class="row" aria-label="Notre Approche">
+      <aside class="bandeau-approche" aria-label="Notre approche">
         <p>Observer , Comprendre , Cultiver</p>
         <span
           >Un projet pédagogique a la croisée de <br class="" />
           l'agronomie et du numérique.</span
         >
       </aside>
-      <section class="" id="Parcours" aria-labelledby="">
-        <p class="">Parcours</p>
-        <h2 id="">Six étapes pour faire pousser la suite.</h2>
-        <p class="">Choisissez une étape et entrez dans la pépinière.</p>
-        <ol class="étapes de l'aventure">
-          <li class="">
+      <section class="parcours conteneur-section" id="parcours" aria-labelledby="titre-parcours">
+        <p class="surtitre">Parcours</p>
+        <h2 id="titre-parcours">Six étapes pour faire pousser la suite.</h2>
+        <p class="intro-section">Choisissez une étape et entrez dans la pépinière.</p>
+        <ol class="etapes-parcours">
+          <li class="etape-active">
             <a href="#geste-01"><span>01</span>Preparer</a>
           </li>
           <li>
@@ -86,15 +86,17 @@
           </li>
         </ol>
       </section>
-      <section class="" id="" aria-labelledby="">
-        <p class="">Dans la pépinière</p>
-        <h2 id="">Les bons gestes , au bon moment</h2>
-        <p class="">Des repères simples à adapter à votre culture et aux conditions du terrain.</p>
-        <div class="">
-          <article class="" id="">
-            <div class=""><span class="">01</span></div>
-            <div class="copie de carte">
-              <p class="carte-déclencheur">Substrat prêt à recevoir les semences.</p>
+      <section class="gestes conteneur-section" id="gestes" aria-labelledby="titre-gestes">
+        <p class="surtitre">Dans la pépinière</p>
+        <h2 id="titre-gestes">Les bons gestes, au bon moment</h2>
+        <p class="intro-section">
+          Des repères simples à adapter à votre culture et aux conditions du terrain.
+        </p>
+        <div class="grille-gestes">
+          <article class="carte-geste" id="geste-01">
+            <div class="visuel-geste"><span class="numero-etape">01</span></div>
+            <div class="copie-carte">
+              <p class="declencheur-carte">Substrat prêt à recevoir les semences.</p>
               <h3>Préparer le terrain</h3>
               <p>
                 Un substrat aéré et drainant pour accueillir les graines dans de bonnes conditions.
@@ -105,76 +107,76 @@
               >
             </div>
           </article>
-          <article class="geste de la carte" id="geste-02">
-            <div class="carte-visuel">
-              <span class="numero de l'étape">02</span>
+          <article class="carte-geste" id="geste-02">
+            <div class="visuel-geste">
+              <span class="numero-etape">02</span>
             </div>
-            <div class="copie de la carte">
-              <p class="declencheur de la carte">Semis en alvéoles, graine par graine.</p>
+            <div class="copie-carte">
+              <p class="declencheur-carte">Semis en alvéoles, graine par graine.</p>
               <h3>Semer avec soin</h3>
               <p>Respectez la profondeur et l'espacement conseillés pour l'espèce choisie.</p>
               <a href="#parcours"
-                >↑ <span class="back">Retour au parcours</span>
+                >↑ <span>Retour au parcours</span>
                 <span aria-hidden="true">Retour au parcours</span>
               </a>
             </div>
           </article>
-          <article class="geste de la carte" id="geste-03">
-            <div class="carte-visuel">
-              <span class="numero de l'étape">03</span>
+          <article class="carte-geste" id="geste-03">
+            <div class="visuel-geste">
+              <span class="numero-etape">03</span>
             </div>
-            <div class="copie de la carte">
-              <p class="declencheur de la carte">Première feuilles au-dessus du substrat.</p>
+            <div class="copie-carte">
+              <p class="declencheur-carte">Premières feuilles au-dessus du substrat.</p>
               <h3>Observer la germination</h3>
               <p>Maintenez une humidité régulière, sans excès,et observer la levée.</p>
               <a href="#parcours"
-                >↑<span class="back">Retour au parcours</span>
+                >↑<span>Retour au parcours</span>
                 <span aria-hidden="true">Retour au parcours</span></a
               >
             </div>
           </article>
-          <article class="geste de la carte" id="geste-04">
-            <div class="carte-visuel">
-              <span class="numero de l'étape">04</span>
+          <article class="carte-geste" id="geste-04">
+            <div class="visuel-geste">
+              <span class="numero-etape">04</span>
             </div>
-            <div class="copie de la carte">
-              <p class="declencheur de la carte">Arrosage doux au pied des jeunes plants.</p>
+            <div class="copie-carte">
+              <p class="declencheur-carte">Arrosage doux au pied des jeunes plants.</p>
               <h3>Accompagner la croissance</h3>
               <p>
                 Ajustez l'arrosage et la lumière. Surveillez chaque jour l'état des jeunes plants.
               </p>
               <a href="#parcours"
-                >↑<span class="back">Retour au parcours</span>
+                >↑<span>Retour au parcours</span>
                 <span aria-hidden="true">Retour au parcours</span></a
               >
             </div>
           </article>
-          <article class="geste de la carte" id="geste-05">
-            <div class="carte-visuel">
-              <span class="numero de l'étape">05</span>
+          <article class="carte-geste" id="geste-05">
+            <div class="visuel-geste">
+              <span class="numero-etape">05</span>
             </div>
-            <div class="copie de la carte">
-              <p class="declencheur de la carte">Plants exposés progressivement en extérieur.</p>
+            <div class="copie-carte">
+              <p class="declencheur-carte">Plants exposés progressivement en extérieur.</p>
               <h3>Endurcir les jeunes plants</h3>
               <p>
                 Habituez progressivement les plants aux conditions extérieures avant le repiquage.
               </p>
               <a href="#parcours"
-                >↑<span class="back">Retour au parcours</span>
+                >↑<span>Retour au parcours</span>
                 <span aria-hidden="true">Retour au parcours</span></a
               >
             </div>
           </article>
-          <article class="geste de la carte" id="geste-06">
-            <div class="carte-visuel">
-              <span class="numero de l'étape">06</span>
+          <article class="carte-geste" id="geste-06">
+            <div class="visuel-geste">
+              <span class="numero-etape">06</span>
             </div>
-            <div class="copie de la carte">
-              <p class="declencheur de la carte">Mise en terre d'un plant avec sa motte</p>
+            <div class="copie-carte">
+              <p class="declencheur-carte">Mise en terre d'un plant avec sa motte</p>
               <h3>Repiquer en pleine terre</h3>
               <p>Preparer la parcelle, preserver les racines et arrosez après la mise en place.</p>
               <a href="#parcours"
-                >↑<span class="back">Retour au parcours</span>
+                >↑<span>Retour au parcours</span>
                 <span aria-hidden="true">Retour au parcours</span></a
               >
             </div>
@@ -182,22 +184,22 @@
         </div>
       </section>
 
-      <section class="pépinière" id="connectée" aria-labelledby="titre connectée">
-        <div class="interne-connecté">
-          <div class="entete connectée">
+      <section class="pepiniere-connectee" id="pepiniere" aria-labelledby="titre-connectee">
+        <div class="interieur-connecte">
+          <div class="entete-connectee">
             <div>
-              <p class="petite entete">La pépinière rencontre le numérique</p>
-              <h2 class="titre connecté">Une pépinière,<br />un peu plus connectée.</h2>
+              <p class="surtitre">La pépinière rencontre le numérique</p>
+              <h2>Une pépinière,<br />un peu plus connectée.</h2>
             </div>
-            <p class="intro-connectée">
+            <p class="intro-connectee">
               la technologie accompagne l'observation. <br />Elle ne la remplace pas.
             </p>
           </div>
-          <div class="contenue connecté">
-            <div class="visuel connecté" aria-hidden="true"><span></span></div>
-            <ol class="liste-connectée">
+          <div class="contenu-connecte">
+            <div class="visuel-connecte" aria-hidden="true"><span></span></div>
+            <ol class="liste-connectee">
               <li>
-                <span class="index-connecté">01</span>
+                <span class="index-connecte">01</span>
                 <div>
                   <h3>Mesurer pour mieux arroser</h3>
                   <p>
@@ -207,7 +209,7 @@
                 </div>
               </li>
               <li>
-                <span class="index-connecté">02</span>
+                <span class="index-connecte">02</span>
                 <div>
                   <h3>Identifier chaque parcelle</h3>
                   <p>
@@ -217,7 +219,7 @@
                 </div>
               </li>
               <li>
-                <span class="index-connectée">03</span>
+                <span class="index-connecte">03</span>
                 <div>
                   <h3>Preparer le terrain depuis le ciel</h3>
                   <p>
@@ -230,13 +232,13 @@
           </div>
         </div>
       </section>
-      <section class="section-ressources" aria-labelledby="titre-des-ressources">
-        <p class="petit-titre">pour aller plus loin</p>
-        <h2 class="titre-des-ressources">Curieux, Désireux d'en savoir plus ?</h2>
+      <section class="ressources conteneur-section" aria-labelledby="titre-des-ressources">
+        <p class="surtitre">Pour aller plus loin</p>
+        <h2>Curieux, Désireux d'en savoir plus ?</h2>
         <p class="intro-section">Des pistes pour approfondir vos découvertes après la visite.</p>
-        <div class="bloc-ressource">
+        <div class="grille-ressources">
           <article class="ressource">
-            <p class="type-de-ressource">FAQ</p>
+            <p class="type-ressource">FAQ</p>
             <h3>les bases de la production végétale</h3>
             <p>Pratiques agricoles et ressources pédagogiques.</p>
             <a href="https://www.chambres-agriculture.fr/"
@@ -244,13 +246,13 @@
             >
           </article>
           <article class="ressource">
-            <p class="type-de-ressource">CIRAD</p>
+            <p class="type-ressource">CIRAD</p>
             <h3>l'Agriculture rencontre le vivant</h3>
             <p>Comprendre les cultures et leurs écosystèmes.</p>
             <a href="https://www.cirad.fr/">Consulter le site <span aria-hidden="true">↗</span></a>
           </article>
           <article class="ressource">
-            <p class="type-de-ressource">INRAE</p>
+            <p class="type-ressource">INRAE</p>
             <h3>La Science au service des plantes</h3>
             <p>Explorer les recherches sur le végétal.</p>
             <a href="https://www.inrae.fr/">Consulter le site <span aria-hidden="true">↗</span></a>
