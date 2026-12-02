@@ -16,22 +16,19 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <header class="Site-header">
-    <a href="brand" href="#Acceuil" aria-label="plant.  — accueil">
-      <span class="De marque">Plant.</span>
-      <span class="Slogan de marque">Digital Nursery</span>
-    </a>
-    <nav
-      class="Barre de navigation principale"
-      aria-label="Navigation Principale"
-    >
-      <a href="#acceuil">Acceuil</a>
-      <a href="#parcours">Les étapes</a>
-      <a href="#pepiniere">Notre pépiniere</a>
-    </nav>
-    <a class="Bouton" href="Parcours">Explorer le Parcours</a>
-  </header>
   <body>
+    <header class="Site-header">
+      <a href="brand" href="#Acceuil" aria-label="plant.  — accueil">
+        <span class="De marque">Plant.</span>
+        <span class="Slogan de marque">Digital Nursery</span>
+      </a>
+      <nav class="Barre de navigation principale" aria-label="Navigation Principale">
+        <a href="#acceuil">Acceuil</a>
+        <a href="#parcours">Les étapes</a>
+        <a href="#pepiniere">Notre pépiniere</a>
+      </nav>
+      <a class="Bouton" href="Parcours">Explorer le Parcours</a>
+    </header>
     <main>
       <section
         class="bloc de présentation principal"
@@ -39,25 +36,25 @@
         aria-labelledby="titre principal"
       >
         <div class="Copie">
-          <p class="">Cultiver Aujourd'hui, comprendre Demain</p>
-          <h1 class="">Tout commence <br />Par une graine</h1>
-          <p class="">
-            De la premiere semence au repiquage, découvrez les gestes qui font
-            grandir une pépinière. Un parcours visuel , au plus près du vivant
+          <p class="Sous-titre">Cultiver Aujourd'hui, comprendre Demain</p>
+          <h1 class="texte-intro">Tout commence <br />Par une graine</h1>
+          <p class="paragraphe d'intro">
+            De la premiere semence au repiquage, découvrez les gestes qui font grandir une
+            pépinière. Un parcours visuel , au plus près du vivant
           </p>
           <a class="Bouton" href="Gestes"
             >Découvrir les Bons Gestes <span aria-hidden="true">↗</span></a
           >
-          <p class="">Apprendre par l'image , un geste a la fois</p>
+          <p class="phrase">Apprendre par l'image , un geste a la fois</p>
         </div>
-        <figure class="">
-          <div class="">
+        <figure class="fig">
+          <div class="legendefig">
             <span>Du semis a la vie </span>
             <strong> Jeunes Plants en pépinière </strong>
           </div>
         </figure>
       </section>
-      <aside class="" aria-label="Notre Approche">
+      <aside class="row" aria-label="Notre Approche">
         <p>Observer , Comprendre , Cultiver</p>
         <span
           >Un projet pédagogique a la croisée de <br class="" />
@@ -92,24 +89,67 @@
       <section class="" id="" aria-labelledby="">
         <p class="">Dans la pépinière</p>
         <h2 id="">Les bons gestes , au bon moment</h2>
-        <p class="">
-          Des repères simples à adapter à votre culture et aux conditions du
-          terrain.
-        </p>
-          <div class="">
+        <p class="">Des repères simples à adapter à votre culture et aux conditions du terrain.</p>
+        <div class="">
           <article class="" id="">
             <div class=""><span class="">01</span></div>
-            <div class="">
-              <p class="">Substrat prêt à recevoir les semences.</p>
+            <div class="copie de carte">
+              <p class="carte-déclencheur">Substrat prêt à recevoir les semences.</p>
               <h3>Préparer le terrain</h3>
               <p>
-                Un substrat aéré et drainant pour accueillir les graines dans de
-                bonnes conditions.
+                Un substrat aéré et drainant pour accueillir les graines dans de bonnes conditions.
               </p>
               <a href="#parcours"
                 >↑ <span class="">Retour au parcours</span
-                ><span aria-hidden="">Retour au parcours</span></a
+                ><span aria-hidden="true">Retour au parcours</span></a
               >
+            </div>
+          </article>
+          <article class="geste de la carte" id="geste-02">
+            <div class="carte-visuel">
+              <span class="numero de l'étape">02</span>
+            </div>
+            <div class="copie de la carte">
+              <p class="declencheur de la carte">Semis en alvéoles, graine par graine.</p>
+              <h3>Semer avec soin</h3>
+              <p>Respectez la profondeur et l'espacement conseillés pour l'espèce choisie.</p>
+              <a href="#parcours"
+                >↑ <span class="back">Retour au parcours</span>
+                <span aria-hidden="true">Retour au parcours</span>
+              </a>
+            </div>
+          </article>
+          <article class="geste de la carte" id="geste-03">
+            <div class="carte-visuel">
+              <span class="numero de l'étape">03</span>
+            </div>
+            <div class="copie de la carte">
+              <p class="declencheur de la carte">Première feuilles au-dessus du substrat.</p>
+              <h3>Observer la germination</h3>
+              <p>Maintenez une humidité régulière, sans excès,et observer la levée.</p>
+              <a href="#parcours"
+                >↑<span class="back">Retour au parcours</span>
+                <span aria-hidden="true">Retour au parcours</span></a
+              >
+            </div>
+          </article>
+          <article class="geste de la carte" id="geste-04">
+            <div class="carte-visuel">
+              <span class="numero de l'étape">04</span>
+            </div>
+            <div class="copie de la carte">
+              <p class="declencheur de la carte">Arrosage doux au pied des jeunes plants.</p>
+              <h3>Accompagner la croissance</h3>
+              <p>
+                Ajustez l'arrosage et la lumière. Surveillez chaque jour l'état des jeunes plants.
+              </p>
+              <a href="#parcours"
+                >↑<span class="back">Retour au parcours</span>
+                <span aria-hidden="true">Retour au parcours</span></a
+              >
+            </div>
+          </article>
+        </div>
       </section>
     </main>
   </body>
