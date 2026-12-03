@@ -24,6 +24,17 @@ p,
 figure {
   margin-top: 0;
 }
+figure.visuel-principal {
+  background-image: url(/images/background-red-speckled-kidney-beans-close-up-view.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 637px;
+  height: 717px;
+  left: 766px;
+  top: 77px;
+  border-radius: 16px;
+}
 h1,
 h2,
 .carte-geste h3,
