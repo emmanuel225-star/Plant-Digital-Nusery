@@ -273,6 +273,7 @@ h1 {
   overflow: hidden;
   border-radius: 9px;
   background: #f5f2f4;
+  cursor: pointer;
 }
 .visuel-geste {
   position: relative;
@@ -363,6 +364,29 @@ h1 {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+}
+.msi {
+  color: #4a1b42;
+}
+@keyframes survol-carte {
+  from {
+    opacity: 0;
+    transform: translate(33px);
+  }
+  to {
+    opacity: 0.9;
+    transform: translate(11px);
+  }
+}
+
+.carte-geste:hover {
+  transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+.grille-gestes:hover {
+  animation-name: survol-carte;
+  animation-duration: 2s;
+  animation-timing-function: ease-out;
+  animation-fill-mode: forwards;
 }
 .visuel-connecte span {
   width: 100%;
