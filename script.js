@@ -1,8 +1,12 @@
-const cartes = document.querySelectorAll(".carte-geste");
-console.log(cartes);
+const cartes = document.querySelectorAll("carte-geste");
 
 cartes.forEach(function (carte) {
   carte.addEventListener("click", function () {
-    console.log("carte cliquée");
+    const video = carte.querySelector("video");
+    if (video.paused) {
+      video.play();
+    } else {
+      video.paused();
+    }
   });
 });
